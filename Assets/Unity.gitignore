@@ -1,0 +1,75 @@
+# ==========================================
+# Unity 项目 .gitignore
+# 用法：把本文件复制到 Unity 项目根目录，并改名为 .gitignore
+# （文件名前面有个点，没有 .txt 后缀）
+# ==========================================
+
+# ---- Unity 自动生成的缓存目录（绝对不能上传）----
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# ---- 资源 meta 文件要保留（只有当对应资源被忽略时才忽略 meta）----
+!/[Aa]ssets/**/*.meta
+
+# 如果你要用 Asset Store 的插件工具，取消下面这行注释
+# /[Aa]ssets/AssetStoreTools*
+
+# JetBrains Rider 自动生成的插件
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# ---- IDE / 编辑器缓存 ----
+.vs/
+.gradle/
+.idea/
+ExportedObj/
+.consulo/
+
+# ---- IDE 自动生成的解决方案和工程文件 ----
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ---- Unity 崩溃时生成的文件 ----
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+
+# ---- 打包产物 ----
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ---- Crashlytics ----
+crashlytics-build.properties
+
+# ---- Addressables 打包产物 ----
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# ---- Android 临时生成资源 ----
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# ---- 操作系统垃圾文件 ----
+.DS_Store
+Thumbs.db
+desktop.ini

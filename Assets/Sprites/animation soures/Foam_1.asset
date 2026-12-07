@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
+  m_Name: Foam_1
+  m_EditorClassIdentifier: 
+  m_AnimatedSprites:
+  - {fileID: 1589387956, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: 819320692, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: 214155233, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: -1951207671, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: -402748033, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: -2025981362, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: -858053068, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  - {fileID: 448354396, guid: 275c05dddddfc224c9ed91f7f4958b96, type: 3}
+  m_MinSpeed: 5
+  m_MaxSpeed: 5
+  m_AnimationStartTime: 0
+  m_AnimationStartFrame: 0
+  m_TileColliderType: 0
+  m_TileAnimationFlags: 0
